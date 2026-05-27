@@ -1,0 +1,20 @@
+{
+  "name": "medfinder-job-application",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MedFinder Job Application Portal — React/Vite client + Express MCP-proxy server. Deployable to Cloud Run via Google Buildpacks (no Dockerfile).",
+  "scripts": {
+    "gcp-build": "npm install --prefix client && npm run build --prefix client",
+    "start": "node server/server.js",
+    "install:all": "npm install && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "dev:server": "node server/server.js",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
